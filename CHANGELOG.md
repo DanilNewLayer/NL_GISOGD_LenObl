@@ -4,6 +4,13 @@
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [1.0.1] — 2026-12-06
+
+### Документация
+
+- Скриншоты окна плагина (вкладки «WMS-слои» и «Векторные слои») и карт
+  в `docs/screenshots/`, добавлены в README.
+
 ## [1.0.0] — 2026-12-06
 
 ### Добавлено

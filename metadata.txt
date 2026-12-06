@@ -3,7 +3,7 @@ name=NL_GISOGD_LenObl
 qgisMinimumVersion=3.22
 qgisMaximumVersion=3.99
 description=Layers of the State Information System for Urban Planning (ГИСОГД) of Leningrad Oblast (gisogd.lenobl.ru) in QGIS: 142 layers in 22 sections as WMS rasters with the portal's styling, and the same layers as WFS vectors with full attributes by map or layer extent (imitating the portal's polygon search). Field names stay Latin, exactly as GeoServer returns them.
-version=1.0.0
+version=1.0.1
 author=Architect Danil Marzaev
 email=newlayer@ro.ru
 
@@ -23,4 +23,4 @@ experimental=False
 deprecated=False
 server=False
 
-changelog=1.0.0 — первый выпуск NL_GISOGD_LenObl: фирменное окно, меню «Модули newlayer.ru», каталог из 22 разделов и 142 слоёв ГИСОГД ЛО, растровый режим WMS с оформлением портала, векторный режим WFS по охвату (окно карты или слой), имитация «поиска в полигоне», полные атрибуты с русскими подписями полей, картографическая основа OpenStreetMap.
+changelog=1.0.1 — скриншоты окна плагина и карт в README; 1.0.0 — первый выпуск NL_GISOGD_LenObl: фирменное окно, меню «Модули newlayer.ru», каталог из 22 разделов и 142 слоёв ГИСОГД ЛО, вкладка «WMS-слои» с оформлением портала, вкладка «Векторные слои» с выбором охвата (окно карты или слой), имитация «поиска в полигоне», полные атрибуты латиницей.
