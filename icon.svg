@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#c8321a"/>
+  <rect x="13" y="48.5" width="38" height="5" rx="2.5" fill="#84dbaa" stroke="#078457" stroke-width="1"/>
+  <rect x="17" y="16" width="15" height="34" rx="1.5" fill="#ffffff"/>
+  <rect x="19.5" y="20" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="26" y="20" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="19.5" y="28" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="26" y="28" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="19.5" y="36" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="26" y="36" width="4.5" height="4.5" fill="#c8321a"/>
+  <rect x="34" y="23" width="14" height="27" rx="1.5" fill="#ffffff"/>
+  <rect x="36.5" y="27" width="4" height="4" fill="#c8321a"/>
+  <rect x="42" y="27" width="4" height="4" fill="#c8321a"/>
+  <rect x="36.5" y="35" width="4" height="4" fill="#c8321a"/>
+  <rect x="42" y="35" width="4" height="4" fill="#c8321a"/>
+  <path d="M45 8 L48.5 16 L45 13.2 L41.5 16 Z" fill="#f2b233"/>
+</svg>

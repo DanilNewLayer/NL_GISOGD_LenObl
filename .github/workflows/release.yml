@@ -1,0 +1,50 @@
+name: Release NL_GISOGD_LenObl package
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate metadata
+        run: |
+          python .github/scripts/validate_plugin.py \
+            --expected-version "${GITHUB_REF_NAME#v}"
+
+      - name: Build QGIS plugin package
+        run: |
+          mkdir -p build/NL_GISOGD_LenObl
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='.gitignore' \
+            --exclude='.gitattributes' \
+            --exclude='build' \
+            --exclude='dist' \
+            --exclude='__pycache__' \
+            --exclude='*.pyc' \
+            --exclude='*.zip' \
+            ./ build/NL_GISOGD_LenObl/
+          cd build
+          zip -r ../NL_GISOGD_LenObl.zip NL_GISOGD_LenObl
+
+      - name: Validate package
+        run: |
+          python .github/scripts/validate_plugin.py \
+            --zip NL_GISOGD_LenObl.zip \
+            --expected-version "${GITHUB_REF_NAME#v}"
+
+      - name: Upload release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: NL_GISOGD_LenObl.zip
+          overwrite_files: true

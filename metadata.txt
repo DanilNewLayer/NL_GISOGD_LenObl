@@ -1,0 +1,26 @@
+[general]
+name=NL_GISOGD_LenObl
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Layers of the State Information System for Urban Planning (ГИСОГД) of Leningrad Oblast (gisogd.lenobl.ru) in QGIS: 142 layers in 22 sections as WMS rasters with the portal's styling, and the same layers as WFS vectors with full attributes by map or layer extent (imitating the portal's polygon search). Field names stay Latin, exactly as GeoServer returns them.
+version=1.0.0
+author=Architect Danil Marzaev
+email=newlayer@ro.ru
+
+about=NL_GISOGD_LenObl loads the layer catalogue of the ГИСОГД Leningrad Oblast portal (gisogd.lenobl.ru/app/7/search) into QGIS. The catalogue repeats the site's tree: 22 sections and 142 layers — territorial planning documents, land-use and development rules (ПЗЗ), spatial planning documentation (ППТ), zones with special conditions of use (ЗОУИТ), engineering and transport infrastructure, protected areas and administrative boundaries. The first tab adds layers as WMS rasters rendered by the portal's GeoServer (colours, outlines and labels match the site). The second tab loads the same layers as vectors with full attributes by the current map extent or the extent of any project layer, using the same WFS INTERSECTS request as the portal's polygon search. Field names stay Latin, exactly as GeoServer returns them. / Плагин загружает каталог слоёв портала ГИСОГД Ленинградской области (gisogd.lenobl.ru/app/7/search) в QGIS. Каталог повторяет дерево сайта: 22 раздела и 142 слоя — документы территориального планирования, ПЗЗ, документация по планировке территории, ЗОУИТ, инженерная и транспортная инфраструктура, ООПТ и административные границы. Первая вкладка добавляет слои как растровые WMS, которые отрисовывает GeoServer портала (цвета, обводки и подписи — как на сайте). Вторая вкладка загружает те же слои как векторные с полными атрибутами по текущему окну карты или охвату любого слоя проекта — тем же WFS-запросом INTERSECTS, что и «поиск в полигоне» портала. Имена полей остаются латинскими, в точности как отдаёт GeoServer.
+
+homepage=https://github.com/DanilNewLayer/NL_GISOGD_LenObl#readme
+repository=https://github.com/DanilNewLayer/NL_GISOGD_LenObl
+tracker=https://github.com/DanilNewLayer/NL_GISOGD_LenObl/issues
+license=GPL-2.0
+
+hasProcessingProvider=no
+
+tags=gisogd,lenobl,isogd,geoportal,pzz,ppt,zouit,wms,wfs,urban,web
+category=Web
+icon=icon.png
+experimental=False
+deprecated=False
+server=False
+
+changelog=1.0.0 — первый выпуск NL_GISOGD_LenObl: фирменное окно, меню «Модули newlayer.ru», каталог из 22 разделов и 142 слоёв ГИСОГД ЛО, растровый режим WMS с оформлением портала, векторный режим WFS по охвату (окно карты или слой), имитация «поиска в полигоне», полные атрибуты с русскими подписями полей, картографическая основа OpenStreetMap.
