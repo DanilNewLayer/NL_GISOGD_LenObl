@@ -100,12 +100,19 @@ GeoServer returns them.
 Требуется QGIS 3.22+. Внешних зависимостей нет: сеть — через `requests`
 (входит в QGIS).
 
+### Из официального репозитория QGIS
+
+Плагин опубликован в [официальном репозитории QGIS](https://plugins.qgis.org/plugins/NL_GISOGD_LenObl/).
+В QGIS откройте **Модули → Управление модулями…**, найдите
+`NL_GISOGD_LenObl` и нажмите **Установить**.
+
 ### Из ZIP
 
-1. QGIS → **Модули → Управление модулями… → Установить из ZIP**.
-2. Выберите `NL_GISOGD_LenObl.zip`.
-3. Включите **NL_GISOGD_LenObl**.
-4. Пункт появится в меню **Модули → Модули newlayer.ru → Слои ГИСОГД ЛО**
+1.Скачайте `NL_GISOGD_LenObl.zip` из [последнего релиза](https://github.com/DanilNewLayer/NL_GISOGD_LenObl/releases/latest).
+2. QGIS → **Модули → Управление модулями… → Установить из ZIP**.
+3. Выберите `NL_GISOGD_LenObl.zip`.
+4. Включите **NL_GISOGD_LenObl**.
+5. Пункт появится в меню **Модули → Модули newlayer.ru → Слои ГИСОГД ЛО**
    и на панели инструментов.
 
 ### Вручную
